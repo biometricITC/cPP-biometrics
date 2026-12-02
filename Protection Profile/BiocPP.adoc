@@ -179,7 +179,7 @@ Zero-effort Impostor Attempt::
 |Incorporated updated PAD levels and CC:2022 compliance
 
 |2.1
-|<date>
+|December 4, 2026
 |Updates to the Attack Potential Table and PP-Modules for AVA_VAN and support for PP_MDF_V4.0
 
 |{revnumber}
