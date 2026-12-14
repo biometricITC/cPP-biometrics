@@ -449,7 +449,7 @@ Full evaluation activities are not repeated in the <<BIOSD>> for the requirement
 
 The SFRs listed in this section are defined in the <<TS 103 732-1>> and relevant to the secure operation of the biometric enrolment and verification. It is necessary for the ST author to complete selections and/or assignments for these SFRs in a specific manner in order to ensure that the functionality provided by the mobile device is consistent with the functionality required by the biometric enrolment and verification in order for it to conform to this PP-Module.
 
-If a portion of the SFR or the appication not is not included, it does not need to be changed for compliance with this PP-Module.
+If a portion of the SFR or the application not is not included, it does not need to be changed for compliance with this PP-Module.
 
 ===== Class: Cryptographic Support (FCS)
 This PP-Module does not modify SFRs in FCS class as it is defined in the <<TS 103 732-1>>. However, the cryptographic key hierarchy description will need to show how the BAF is used in relation to the keys in the hierarchy.
